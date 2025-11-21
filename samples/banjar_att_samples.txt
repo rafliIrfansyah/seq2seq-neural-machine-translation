@@ -1,0 +1,240 @@
+Epoch 5 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ulun , , , , , , , , , .
+
+Epoch 5 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Ulun , , , , , , , , , , .
+
+Epoch 5 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Ulun ulun di , , , , , , , .
+
+Epoch 10 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Wadahnya nang , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , .
+
+Epoch 10 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , , , ,
+
+Epoch 10 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Wadah ulun nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang .
+
+Epoch 15 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Wadah nang nang , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,
+
+Epoch 15 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , , nyaman .
+
+Epoch 15 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Wadah ulun ulun nang di nang di nang di nang di nang di nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang nang .
+
+Epoch 20 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu nang nang , , , , , , , , , , , , , , , , , , , , , nyaman , , nyaman , wan nyaman .
+
+Epoch 20 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , kada nyaman .
+
+Epoch 20 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Ngini ulun ulun nang di nang nang di nang nang di nang nang di nang nang nang nang nang nang nang nang . .
+
+Epoch 25 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu nang ulun , , , , , , , , , , , , , , , , , , , , , , , , , , wan nyaman .
+
+Epoch 25 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , kada kada .
+
+Epoch 25 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang di gara - gara - nang nang di nang nang di wan nang nang wan kada nang .
+
+Epoch 30 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu ulun , , , , , , , , , , , , , , , , , , , , , , , wan jua nyaman .
+
+Epoch 30 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , kada kada kada .
+
+Epoch 30 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang di nang nang di nang nang nang di wan nang nang wan wan wan nang .
+
+Epoch 35 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu nang ulun , , , , , , , , , , , , , , , , , , , , , , , , wan jua nyaman .
+
+Epoch 35 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya , , , , , kada kada kada .
+
+Epoch 35 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang di gara - gara - nang nang nang di wan wan nang wan wan wan wan nang .
+
+Epoch 40 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu nang ulun , , , , , , , , , , , , , , , , , , , , , , , wan jua nyaman .
+
+Epoch 40 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , kada kada kada .
+
+Epoch 40 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang di nang nang nang di nang nang nang di wan wan nang wan wan wan wan wan nang .
+
+Epoch 45 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu nang ulun , , , , , , , , , , , , , , , , , , , , , , wan jua nyaman .
+
+Epoch 45 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , kada kada kada .
+
+Epoch 45 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang di nang nang kawa nang nang di wan nang nang wan wan wan wan wan wan wan wan nang .
+
+Epoch 50 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu nang ulun , , , , , , , , , , , , , , , , , , , , , , wan jua nyaman wan
+
+Epoch 50 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , kada kada kada .
+
+Epoch 50 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang di nang nang nang di nang nang nang di wan wan wan wan wan wan wan wan wan nang .
+
+Epoch 55 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu nang ulun , , , , , , , , , , , , , , , , , , , , , , wan jua nyaman .
+
+Epoch 55 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , kada kada kada .
+
+Epoch 55 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang nang kawa nang nang nang nang di wan nang nang wan wan wan wan wan wan wan wan .
+
+Epoch 60 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu nang ulun , , , , , , , , , , , , , , , , , , , , , , wan wan jua nyaman
+
+Epoch 60 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , kada kada .
+
+Epoch 60 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang nang kawa nang nang nang nang di wan nang nang wan wan wan wan wan wan wan wan .
+
+Epoch 65 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu ulun , , , , , , , , , , , , , , , , , , , , , , , wan wan jua nyaman
+
+Epoch 65 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , kada kada .
+
+Epoch 65 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang nang kawa nang nang nang nang di wan nang nang wan wan wan wan wan wan wan wan .
+
+Epoch 70 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu ulun , , , , , , , , , , , , , , , , , , , , , , , wan wan jua nyaman
+
+Epoch 70 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , kada kada .
+
+Epoch 70 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang nang kawa nang nang nang nang di wan nang nang wan wan wan wan wan wan wan wan .
+
+Epoch 75 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu ulun , , , , , , , , , , , , , , , , , , , , , , , wan wan jua nyaman
+
+Epoch 75 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , kada kada .
+
+Epoch 75 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang nang kawa nang nang nang nang di wan nang nang wan wan wan wan wan wan wan wan .
+
+Epoch 80 SAMPLE 1
+SRC: Dekat dengan hotel saya menginap , hanya ditempuh jalan kaki , di sini banyak sekali pilihan makanannya , tempat yang luas , dan menyenangkan
+REF: Cepak saka hotelku nginep , namung di gawa mlaku , ing kene akeh tenan pilian panganane , panggonane sing amba , lan nyenengake
+PRED: Ristu ulun , , , , , , , , , , , , , , , , , , , , , , , wan wan jua nyaman
+
+Epoch 80 SAMPLE 2
+SRC: Iya benar , dia sedang jaga warung .
+REF: Iya bener , deknen lagi jaga warung .
+PRED: Wadahnya nyaman , , , , kada kada .
+
+Epoch 80 SAMPLE 3
+SRC: Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan kep ting nya dan dikembalikan .
+REF: Kangk unge lumayan nanging yuyu saus padang e nguciwakake dhewe di ke i yuyu sing kopong akhir dhewe ora mangan yu yune lan dibalekake .
+PRED: Par ulun ulun nang nang nang nang kawa nang nang nang nang di wan nang nang wan wan wan wan wan wan wan wan .
+
